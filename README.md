@@ -22,7 +22,6 @@ A home user wants to use a wireless router to connect 3 PCs. All 3 PCs should ob
 
 3 generic PCs (PC0, PC1, PC2), each connected to an Ethernet port on the wireless router with a copper straight-through cable.
 
-![Topology](screenshots/01-topology.png)
 
 ---
 
@@ -54,13 +53,11 @@ A home user wants to use a wireless router to connect 3 PCs. All 3 PCs should ob
 5. PC0 → **IP Configuration** → **Static**, then **DHCP**.
 6. Open **Command Prompt** and run `ipconfig` to record PC0's address.
 
-![Router DHCP settings](screenshots/02-router-dhcp.png)
 
 ### Part 5: Enable DHCP on the other PCs
 1. PC1 → **Desktop → IP Configuration → DHCP**, and record the IP address.
 2. Repeat on PC2.
 
-![PC IP configuration](screenshots/03-pc-ip-config.png)
 
 ### Part 6: Verify connectivity
 From PC2 → **Command Prompt**:
@@ -72,7 +69,6 @@ ping 192.168.5.127     # PC1
 ```
 All pings should succeed.
 
-![Ping results](screenshots/04-ping.png)
 
 ---
 
@@ -102,18 +98,6 @@ All pings should succeed.
 - The DHCP pool is defined by a starting address and a maximum number of users
 - `ipconfig` shows a client's address, and `ping` verifies connectivity to the router and to other hosts
 
-## Files
-
-```
-.
-├── README.md
-├── configure-dhcp-wireless-router.pkt    # Packet Tracer file
-└── screenshots/
-    ├── 01-topology.png
-    ├── 02-router-dhcp.png
-    ├── 03-pc-ip-config.png
-    └── 04-ping.png
-```
 
 ## Source
 
